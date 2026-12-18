@@ -1,0 +1,138 @@
+{
+ "crops": [
+  {
+   "id": "carrot",
+   "unlockLevel": 1,
+   "growthSteps": 3,
+   "harvestQuantity": 3,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "carrot"
+  },
+  {
+   "id": "tomato",
+   "unlockLevel": 4,
+   "growthSteps": 3,
+   "harvestQuantity": 3,
+   "weeds": true,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "tomato"
+  },
+  {
+   "id": "potato",
+   "unlockLevel": 6,
+   "growthSteps": 3,
+   "harvestQuantity": 4,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "potato"
+  },
+  {
+   "id": "radish",
+   "unlockLevel": 7,
+   "growthSteps": 2,
+   "harvestQuantity": 3,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "radish"
+  },
+  {
+   "id": "cabbage",
+   "unlockLevel": 8,
+   "growthSteps": 3,
+   "harvestQuantity": 2,
+   "weeds": true,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "cabbage"
+  },
+  {
+   "id": "corn",
+   "unlockLevel": 9,
+   "growthSteps": 3,
+   "harvestQuantity": 3,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field",
+    "tractor_field"
+   ],
+   "item": "corn"
+  },
+  {
+   "id": "onion",
+   "unlockLevel": 12,
+   "growthSteps": 2,
+   "harvestQuantity": 3,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "onion"
+  },
+  {
+   "id": "spinach",
+   "unlockLevel": 14,
+   "growthSteps": 2,
+   "harvestQuantity": 3,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "spinach"
+  },
+  {
+   "id": "cucumber",
+   "unlockLevel": 17,
+   "growthSteps": 3,
+   "harvestQuantity": 3,
+   "weeds": true,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "cucumber"
+  },
+  {
+   "id": "pumpkin",
+   "unlockLevel": 19,
+   "growthSteps": 3,
+   "harvestQuantity": 1,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field"
+   ],
+   "item": "pumpkin"
+  },
+  {
+   "id": "wheat",
+   "unlockLevel": 41,
+   "growthSteps": 3,
+   "harvestQuantity": 4,
+   "weeds": false,
+   "growsIn": [
+    "vegetable_field",
+    "tractor_field"
+   ],
+   "item": "wheat"
+  },
+  {
+   "id": "sunflower",
+   "unlockLevel": 52,
+   "growthSteps": 3,
+   "harvestQuantity": 2,
+   "weeds": false,
+   "growsIn": [
+    "tractor_field"
+   ],
+   "item": "sunflower_seeds"
+  }
+ ]
+}

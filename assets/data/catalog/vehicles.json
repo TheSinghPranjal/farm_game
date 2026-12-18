@@ -1,0 +1,42 @@
+{
+ "vehicles": [
+  {
+   "id": "small_tractor",
+   "unlockLevel": 51,
+   "tasks": [
+    "plough",
+    "seed",
+    "transport"
+   ],
+   "attachments": [
+    "plough",
+    "seeder",
+    "trailer"
+   ]
+  },
+  {
+   "id": "water_tanker",
+   "unlockLevel": 53,
+   "tasks": [
+    "water"
+   ],
+   "attachments": []
+  },
+  {
+   "id": "harvester",
+   "unlockLevel": 55,
+   "tasks": [
+    "harvest"
+   ],
+   "attachments": []
+  },
+  {
+   "id": "farm_truck",
+   "unlockLevel": 59,
+   "tasks": [
+    "deliver"
+   ],
+   "attachments": []
+  }
+ ]
+}

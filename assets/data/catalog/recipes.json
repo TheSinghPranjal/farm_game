@@ -1,0 +1,299 @@
+{
+ "recipes": [
+  {
+   "id": "milk_bottle",
+   "station": "bottler",
+   "inputs": {
+    "milk": 1
+   },
+   "unlockLevel": 36,
+   "steps": [
+    {
+     "action": "pour",
+     "gesture": "hold",
+     "reps": 1
+    },
+    {
+     "action": "fill",
+     "gesture": "tap",
+     "reps": 1
+    },
+    {
+     "action": "closeLid",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "milk_bottle",
+   "outputQuantity": 1
+  },
+  {
+   "id": "apple_juice",
+   "station": "juicer",
+   "inputs": {
+    "apple": 3
+   },
+   "unlockLevel": 37,
+   "steps": [
+    {
+     "action": "wash",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "putIn",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "press",
+     "gesture": "hold",
+     "reps": 1
+    },
+    {
+     "action": "fill",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "apple_juice",
+   "outputQuantity": 1
+  },
+  {
+   "id": "strawberry_jam",
+   "station": "pot",
+   "inputs": {
+    "strawberry": 3
+   },
+   "unlockLevel": 38,
+   "steps": [
+    {
+     "action": "wash",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "putIn",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "stir",
+     "gesture": "circle",
+     "reps": 3
+    },
+    {
+     "action": "fill",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "strawberry_jam",
+   "outputQuantity": 1
+  },
+  {
+   "id": "orange_juice",
+   "station": "juicer",
+   "inputs": {
+    "orange": 3
+   },
+   "unlockLevel": 39,
+   "steps": [
+    {
+     "action": "wash",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "putIn",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "press",
+     "gesture": "hold",
+     "reps": 1
+    },
+    {
+     "action": "fill",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "orange_juice",
+   "outputQuantity": 1
+  },
+  {
+   "id": "flour",
+   "station": "mill",
+   "inputs": {
+    "wheat": 3
+   },
+   "unlockLevel": 41,
+   "steps": [
+    {
+     "action": "putIn",
+     "gesture": "drop",
+     "reps": 3
+    },
+    {
+     "action": "grind",
+     "gesture": "tap",
+     "reps": 4
+    },
+    {
+     "action": "fill",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "flour",
+   "outputQuantity": 1
+  },
+  {
+   "id": "bread",
+   "station": "oven",
+   "inputs": {
+    "flour": 1
+   },
+   "unlockLevel": 42,
+   "steps": [
+    {
+     "action": "mix",
+     "gesture": "circle",
+     "reps": 2
+    },
+    {
+     "action": "knead",
+     "gesture": "tap",
+     "reps": 4
+    },
+    {
+     "action": "bake",
+     "gesture": "drop",
+     "reps": 1
+    },
+    {
+     "action": "pack",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "bread",
+   "outputQuantity": 1
+  },
+  {
+   "id": "butter",
+   "station": "churn",
+   "inputs": {
+    "milk": 1
+   },
+   "unlockLevel": 43,
+   "steps": [
+    {
+     "action": "pour",
+     "gesture": "drop",
+     "reps": 1
+    },
+    {
+     "action": "churn",
+     "gesture": "upDown",
+     "reps": 5
+    },
+    {
+     "action": "form",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "butter",
+   "outputQuantity": 1
+  },
+  {
+   "id": "cheese",
+   "station": "cheesePress",
+   "inputs": {
+    "milk": 2
+   },
+   "unlockLevel": 44,
+   "steps": [
+    {
+     "action": "pour",
+     "gesture": "drop",
+     "reps": 1
+    },
+    {
+     "action": "mix",
+     "gesture": "circle",
+     "reps": 3
+    },
+    {
+     "action": "form",
+     "gesture": "tap",
+     "reps": 2
+    },
+    {
+     "action": "pack",
+     "gesture": "tap",
+     "reps": 1
+    }
+   ],
+   "output": "cheese",
+   "outputQuantity": 1
+  },
+  {
+   "id": "honey_jar",
+   "station": "honeyExtractor",
+   "inputs": {
+    "honey": 1
+   },
+   "unlockLevel": 45,
+   "steps": [
+    {
+     "action": "spin",
+     "gesture": "circle",
+     "reps": 3
+    },
+    {
+     "action": "filter",
+     "gesture": "tap",
+     "reps": 1
+    },
+    {
+     "action": "fill",
+     "gesture": "drop",
+     "reps": 1
+    }
+   ],
+   "output": "honey_jar",
+   "outputQuantity": 1
+  },
+  {
+   "id": "yarn",
+   "station": "spinningWheel",
+   "inputs": {
+    "wool": 1
+   },
+   "unlockLevel": 48,
+   "steps": [
+    {
+     "action": "putIn",
+     "gesture": "drop",
+     "reps": 1
+    },
+    {
+     "action": "spin",
+     "gesture": "circle",
+     "reps": 3
+    },
+    {
+     "action": "roll",
+     "gesture": "tap",
+     "reps": 3
+    }
+   ],
+   "output": "yarn",
+   "outputQuantity": 1
+  }
+ ]
+}

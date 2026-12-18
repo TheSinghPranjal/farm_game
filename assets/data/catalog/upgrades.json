@@ -1,0 +1,188 @@
+{
+ "upgrades": [
+  {
+   "id": "U01",
+   "location": "farmhouse",
+   "coins": 30,
+   "stars": 4,
+   "availableFrom": 5,
+   "effects": {},
+   "visualState": "painted"
+  },
+  {
+   "id": "U02",
+   "location": "vegetable_field",
+   "coins": 40,
+   "stars": 7,
+   "availableFrom": 8,
+   "effects": {
+    "vegetablePlots": 6
+   },
+   "visualState": "plots_6"
+  },
+  {
+   "id": "U03",
+   "location": "vegetable_field",
+   "coins": 80,
+   "stars": 20,
+   "availableFrom": 25,
+   "effects": {
+    "vegetablePlots": 9
+   },
+   "visualState": "plots_9"
+  },
+  {
+   "id": "U04",
+   "location": "vegetable_field",
+   "coins": 100,
+   "stars": 35,
+   "availableFrom": 40,
+   "effects": {
+    "plotYieldBonus": 1
+   },
+   "visualState": "rich_soil"
+  },
+  {
+   "id": "U05",
+   "location": "orchard",
+   "coins": 60,
+   "stars": 18,
+   "availableFrom": 20,
+   "effects": {
+    "extraOrchardPlants": {
+     "apple_2": "apple",
+     "orange_2": "orange"
+    }
+   },
+   "visualState": "expanded"
+  },
+  {
+   "id": "U06",
+   "location": "orchard",
+   "coins": 80,
+   "stars": 25,
+   "availableFrom": 26,
+   "effects": {
+    "fruitBonus": 1
+   },
+   "visualState": "big_baskets"
+  },
+  {
+   "id": "U07",
+   "location": "flower_garden",
+   "coins": 40,
+   "stars": 17,
+   "availableFrom": 18,
+   "effects": {
+    "flowerBeds": 6
+   },
+   "visualState": "beds_6"
+  },
+  {
+   "id": "U08",
+   "location": "barn",
+   "coins": 50,
+   "stars": 25,
+   "availableFrom": 26,
+   "effects": {},
+   "visualState": "coop"
+  },
+  {
+   "id": "U09",
+   "location": "barn",
+   "coins": 120,
+   "stars": 34,
+   "availableFrom": 35,
+   "effects": {},
+   "visualState": "renovated"
+  },
+  {
+   "id": "U10",
+   "location": "pond_bees",
+   "coins": 0,
+   "stars": 0,
+   "availableFrom": 40,
+   "effects": {
+    "hives": 2,
+    "beeBeds": 3
+   },
+   "visualState": "bees"
+  },
+  {
+   "id": "U11",
+   "location": "workshop",
+   "coins": 0,
+   "stars": 0,
+   "availableFrom": 41,
+   "effects": {},
+   "visualState": "windmill_working"
+  },
+  {
+   "id": "U12",
+   "location": "workshop",
+   "coins": 100,
+   "stars": 49,
+   "availableFrom": 50,
+   "effects": {},
+   "visualState": "timber"
+  },
+  {
+   "id": "U13",
+   "location": "tractor_field",
+   "coins": 120,
+   "stars": 59,
+   "availableFrom": 60,
+   "effects": {
+    "fieldRows": 4
+   },
+   "visualState": "rows_4"
+  },
+  {
+   "id": "U14",
+   "location": "barn",
+   "coins": 60,
+   "stars": 27,
+   "availableFrom": 28,
+   "effects": {},
+   "visualState": "sheep_shelter"
+  },
+  {
+   "id": "U15",
+   "location": "pond_bees",
+   "coins": 70,
+   "stars": 39,
+   "availableFrom": 40,
+   "effects": {},
+   "visualState": "water_garden"
+  },
+  {
+   "id": "U16",
+   "location": "market",
+   "coins": 150,
+   "stars": 72,
+   "availableFrom": 73,
+   "effects": {
+    "marketSpots": 3
+   },
+   "visualState": "square"
+  },
+  {
+   "id": "U17",
+   "location": "market",
+   "coins": 80,
+   "stars": 78,
+   "availableFrom": 79,
+   "effects": {},
+   "visualState": "festival"
+  },
+  {
+   "id": "U18",
+   "location": "farmhouse",
+   "coins": 200,
+   "stars": 89,
+   "availableFrom": 90,
+   "effects": {},
+   "visualState": "cozy"
+  }
+ ]
+}

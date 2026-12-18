@@ -1,0 +1,24 @@
+{
+ "flowers": [
+  {
+   "id": "tulip",
+   "unlockLevel": 16
+  },
+  {
+   "id": "daisy",
+   "unlockLevel": 16
+  },
+  {
+   "id": "rose",
+   "unlockLevel": 17
+  },
+  {
+   "id": "lavender",
+   "unlockLevel": 33
+  },
+  {
+   "id": "poppy",
+   "unlockLevel": 38
+  }
+ ]
+}

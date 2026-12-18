@@ -1,0 +1,58 @@
+{
+ "locations": [
+  {
+   "id": "farmhouse",
+   "unlockLevel": 0,
+   "x": 1440,
+   "y": 380
+  },
+  {
+   "id": "vegetable_field",
+   "unlockLevel": 1,
+   "x": 420,
+   "y": 780
+  },
+  {
+   "id": "orchard",
+   "unlockLevel": 11,
+   "x": 760,
+   "y": 330
+  },
+  {
+   "id": "flower_garden",
+   "unlockLevel": 16,
+   "x": 250,
+   "y": 360
+  },
+  {
+   "id": "barn",
+   "unlockLevel": 21,
+   "x": 1960,
+   "y": 360
+  },
+  {
+   "id": "pond_bees",
+   "unlockLevel": 33,
+   "x": 2560,
+   "y": 380
+  },
+  {
+   "id": "workshop",
+   "unlockLevel": 36,
+   "x": 980,
+   "y": 760
+  },
+  {
+   "id": "market",
+   "unlockLevel": 46,
+   "x": 2420,
+   "y": 790
+  },
+  {
+   "id": "tractor_field",
+   "unlockLevel": 51,
+   "x": 1600,
+   "y": 800
+  }
+ ]
+}

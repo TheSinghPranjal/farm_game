@@ -1,0 +1,391 @@
+{
+ "items": [
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "category": "crop",
+   "asset": "crop/carrot/harvested",
+   "colors": [
+    "orange"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "tomato",
+   "name": "Tomato",
+   "category": "crop",
+   "asset": "crop/tomato/harvested",
+   "colors": [
+    "red"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "potato",
+   "name": "Potato",
+   "category": "crop",
+   "asset": "crop/potato/harvested",
+   "colors": [
+    "brown"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "radish",
+   "name": "Radish",
+   "category": "crop",
+   "asset": "crop/radish/harvested",
+   "colors": [
+    "red",
+    "pink"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "cabbage",
+   "name": "Cabbage",
+   "category": "crop",
+   "asset": "crop/cabbage/harvested",
+   "colors": [
+    "green"
+   ],
+   "size": "big",
+   "price": 2
+  },
+  {
+   "id": "corn",
+   "name": "Corn",
+   "category": "crop",
+   "asset": "crop/corn/harvested",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "onion",
+   "name": "Onion",
+   "category": "crop",
+   "asset": "crop/onion/harvested",
+   "colors": [
+    "white"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach",
+   "category": "crop",
+   "asset": "crop/spinach/harvested",
+   "colors": [
+    "green"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "cucumber",
+   "name": "Cucumber",
+   "category": "crop",
+   "asset": "crop/cucumber/harvested",
+   "colors": [
+    "green"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "pumpkin",
+   "name": "Pumpkin",
+   "category": "crop",
+   "asset": "crop/pumpkin/harvested",
+   "colors": [
+    "orange"
+   ],
+   "size": "big",
+   "price": 2
+  },
+  {
+   "id": "wheat",
+   "name": "Wheat",
+   "category": "crop",
+   "asset": "crop/wheat/harvested",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "sunflower_seeds",
+   "name": "Sunflower Seeds",
+   "category": "crop",
+   "asset": "crop/sunflower/harvested",
+   "colors": [
+    "brown"
+   ],
+   "size": "small",
+   "price": 2
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "category": "fruit",
+   "asset": "fruit/apple/item",
+   "colors": [
+    "red"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "category": "fruit",
+   "asset": "fruit/orange/item",
+   "colors": [
+    "orange"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry",
+   "category": "fruit",
+   "asset": "fruit/strawberry/item",
+   "colors": [
+    "red"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon",
+   "category": "fruit",
+   "asset": "fruit/lemon/item",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "category": "fruit",
+   "asset": "fruit/banana/item",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "grapes",
+   "name": "Grapes",
+   "category": "fruit",
+   "asset": "fruit/grapes/item",
+   "colors": [
+    "purple"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "category": "fruit",
+   "asset": "fruit/mango/item",
+   "colors": [
+    "orange",
+    "yellow"
+   ],
+   "size": "small",
+   "price": 3
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon",
+   "category": "fruit",
+   "asset": "fruit/watermelon/item",
+   "colors": [
+    "green"
+   ],
+   "size": "big",
+   "price": 3
+  },
+  {
+   "id": "bouquet",
+   "name": "Bouquet",
+   "category": "flower",
+   "asset": "flower/bouquet",
+   "colors": [
+    "pink"
+   ],
+   "size": "small",
+   "price": 4
+  },
+  {
+   "id": "milk",
+   "name": "Milk",
+   "category": "animalProduct",
+   "asset": "product/milk",
+   "colors": [
+    "white"
+   ],
+   "size": "small",
+   "price": 4
+  },
+  {
+   "id": "egg",
+   "name": "Egg",
+   "category": "animalProduct",
+   "asset": "product/egg",
+   "colors": [
+    "white"
+   ],
+   "size": "small",
+   "price": 4
+  },
+  {
+   "id": "wool",
+   "name": "Wool",
+   "category": "animalProduct",
+   "asset": "product/wool",
+   "colors": [
+    "white"
+   ],
+   "size": "small",
+   "price": 4
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "category": "animalProduct",
+   "asset": "product/honey",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 4
+  },
+  {
+   "id": "flour",
+   "name": "Flour",
+   "category": "processed",
+   "asset": "product/flour",
+   "colors": [
+    "white"
+   ],
+   "size": "small",
+   "price": 6
+  },
+  {
+   "id": "bread",
+   "name": "Bread",
+   "category": "processed",
+   "asset": "product/bread",
+   "colors": [
+    "brown"
+   ],
+   "size": "small",
+   "price": 10
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese",
+   "category": "processed",
+   "asset": "product/cheese",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 12
+  },
+  {
+   "id": "butter",
+   "name": "Butter",
+   "category": "processed",
+   "asset": "product/butter",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 9
+  },
+  {
+   "id": "strawberry_jam",
+   "name": "Strawberry Jam",
+   "category": "processed",
+   "asset": "product/strawberry_jam",
+   "colors": [
+    "red"
+   ],
+   "size": "small",
+   "price": 10
+  },
+  {
+   "id": "apple_juice",
+   "name": "Apple Juice",
+   "category": "processed",
+   "asset": "product/apple_juice",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 9
+  },
+  {
+   "id": "orange_juice",
+   "name": "Orange Juice",
+   "category": "processed",
+   "asset": "product/orange_juice",
+   "colors": [
+    "orange"
+   ],
+   "size": "small",
+   "price": 9
+  },
+  {
+   "id": "milk_bottle",
+   "name": "Milk Bottle",
+   "category": "processed",
+   "asset": "product/milk_bottle",
+   "colors": [
+    "white"
+   ],
+   "size": "small",
+   "price": 6
+  },
+  {
+   "id": "honey_jar",
+   "name": "Honey Jar",
+   "category": "processed",
+   "asset": "product/honey_jar",
+   "colors": [
+    "yellow"
+   ],
+   "size": "small",
+   "price": 12
+  },
+  {
+   "id": "yarn",
+   "name": "Yarn",
+   "category": "processed",
+   "asset": "product/yarn",
+   "colors": [
+    "pink"
+   ],
+   "size": "small",
+   "price": 10
+  }
+ ]
+}

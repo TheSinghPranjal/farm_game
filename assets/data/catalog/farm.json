@@ -1,0 +1,19 @@
+{
+ "shelters": [
+  "coop",
+  "sheep_shelter",
+  "stable"
+ ],
+ "newGame": {
+  "vegetablePlots": 4,
+  "fieldRows": 2,
+  "flowerBeds": 3,
+  "coins": 0,
+  "unlocks": [
+   {
+    "kind": "location",
+    "id": "farmhouse"
+   }
+  ]
+ }
+}

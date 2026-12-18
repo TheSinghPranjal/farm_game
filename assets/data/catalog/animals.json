@@ -1,0 +1,209 @@
+{
+ "animals": [
+  {
+   "id": "chicken",
+   "name": "Chiku",
+   "unlockLevel": 21,
+   "shelter": "coop",
+   "product": "egg",
+   "productQuantity": 3,
+   "care": [
+    {
+     "action": "pourGrain",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "feedBucket"
+    },
+    {
+     "action": "feed",
+     "gesture": "auto",
+     "reps": 1
+    }
+   ]
+  },
+  {
+   "id": "cow",
+   "name": "Bobo",
+   "unlockLevel": 23,
+   "product": "milk",
+   "productQuantity": 2,
+   "care": [
+    {
+     "action": "feed",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "grassBundle"
+    },
+    {
+     "action": "milk",
+     "gesture": "upDown",
+     "reps": 4,
+     "tool": "milkPail"
+    }
+   ]
+  },
+  {
+   "id": "sheep",
+   "name": "Wooly",
+   "unlockLevel": 27,
+   "shelter": "sheep_shelter",
+   "product": "wool",
+   "productQuantity": 2,
+   "care": [
+    {
+     "action": "feed",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "feedBucket"
+    },
+    {
+     "action": "brush",
+     "gesture": "rub",
+     "reps": 4,
+     "tool": "brush"
+    },
+    {
+     "action": "shear",
+     "gesture": "slideAlong",
+     "reps": 3,
+     "tool": "shears"
+    }
+   ]
+  },
+  {
+   "id": "goat",
+   "name": "Gigi",
+   "unlockLevel": 29,
+   "product": "milk",
+   "productQuantity": 1,
+   "care": [
+    {
+     "action": "feed",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "leafyBranch"
+    },
+    {
+     "action": "brush",
+     "gesture": "rub",
+     "reps": 3,
+     "tool": "brush"
+    },
+    {
+     "action": "milk",
+     "gesture": "upDown",
+     "reps": 3,
+     "tool": "milkPail"
+    }
+   ]
+  },
+  {
+   "id": "rabbit",
+   "name": "Coco",
+   "unlockLevel": 30,
+   "sticker": "coco",
+   "firstCycleCoins": 5,
+   "care": [
+    {
+     "action": "feed",
+     "gesture": "drop",
+     "reps": 2,
+     "tool": "carrotFeed"
+    },
+    {
+     "action": "cleanHome",
+     "gesture": "rub",
+     "reps": 3,
+     "tool": "broom"
+    }
+   ]
+  },
+  {
+   "id": "pig",
+   "name": "Pinky",
+   "unlockLevel": 31,
+   "sticker": "pinky",
+   "firstCycleCoins": 5,
+   "care": [
+    {
+     "action": "prepareBowl",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "veggieScraps"
+    },
+    {
+     "action": "feed",
+     "gesture": "auto",
+     "reps": 1
+    },
+    {
+     "action": "wash",
+     "gesture": "rub",
+     "reps": 4,
+     "tool": "sponge"
+    },
+    {
+     "action": "popBubbles",
+     "gesture": "tap",
+     "reps": 3,
+     "tool": "bubbleWand"
+    }
+   ]
+  },
+  {
+   "id": "duck",
+   "name": "Daisy",
+   "unlockLevel": 32,
+   "product": "egg",
+   "productQuantity": 2,
+   "care": [
+    {
+     "action": "feed",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "feedBucket"
+    },
+    {
+     "action": "fillPond",
+     "gesture": "hold",
+     "reps": 1,
+     "tool": "wateringCan"
+    }
+   ]
+  },
+  {
+   "id": "horse",
+   "name": "Ruby",
+   "unlockLevel": 34,
+   "shelter": "stable",
+   "sticker": "ruby",
+   "firstCycleCoins": 5,
+   "care": [
+    {
+     "action": "feed",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "hayBale"
+    },
+    {
+     "action": "brush",
+     "gesture": "rub",
+     "reps": 4,
+     "tool": "brush"
+    },
+    {
+     "action": "cleanHome",
+     "gesture": "rub",
+     "reps": 3,
+     "tool": "broom"
+    },
+    {
+     "action": "decorate",
+     "gesture": "drop",
+     "reps": 1,
+     "tool": "ribbon"
+    }
+   ]
+  }
+ ]
+}

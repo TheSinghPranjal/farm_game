@@ -1,0 +1,60 @@
+{
+ "fruits": [
+  {
+   "id": "apple",
+   "form": "tree",
+   "unlockLevel": 11,
+   "fruitsPerCycle": 5,
+   "dryLeaves": true
+  },
+  {
+   "id": "orange",
+   "form": "tree",
+   "unlockLevel": 13,
+   "fruitsPerCycle": 5,
+   "dryLeaves": true
+  },
+  {
+   "id": "strawberry",
+   "form": "bush",
+   "unlockLevel": 15,
+   "fruitsPerCycle": 6,
+   "dryLeaves": false
+  },
+  {
+   "id": "lemon",
+   "form": "tree",
+   "unlockLevel": 18,
+   "fruitsPerCycle": 4,
+   "dryLeaves": true
+  },
+  {
+   "id": "banana",
+   "form": "tree",
+   "unlockLevel": 20,
+   "fruitsPerCycle": 4,
+   "dryLeaves": true
+  },
+  {
+   "id": "grapes",
+   "form": "vine",
+   "unlockLevel": 22,
+   "fruitsPerCycle": 4,
+   "dryLeaves": false
+  },
+  {
+   "id": "mango",
+   "form": "tree",
+   "unlockLevel": 24,
+   "fruitsPerCycle": 4,
+   "dryLeaves": true
+  },
+  {
+   "id": "watermelon",
+   "form": "groundVine",
+   "unlockLevel": 26,
+   "fruitsPerCycle": 2,
+   "dryLeaves": false
+  }
+ ]
+}

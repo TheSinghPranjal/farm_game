@@ -1,0 +1,356 @@
+{
+ "decorations": [
+  {
+   "id": "wooden_fence",
+   "coins": 10,
+   "unlockLevel": 10,
+   "tags": [
+    "fence"
+   ]
+  },
+  {
+   "id": "white_picket_fence",
+   "coins": 15,
+   "unlockLevel": 14,
+   "tags": [
+    "fence"
+   ]
+  },
+  {
+   "id": "stone_path",
+   "coins": 10,
+   "unlockLevel": 18,
+   "tags": [
+    "path",
+    "garden"
+   ]
+  },
+  {
+   "id": "flower_path",
+   "coins": 20,
+   "unlockLevel": 22,
+   "tags": [
+    "path",
+    "garden"
+   ]
+  },
+  {
+   "id": "apple_sapling",
+   "coins": 15,
+   "unlockLevel": 26,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "pine_tree",
+   "coins": 20,
+   "unlockLevel": 30,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "cherry_tree",
+   "coins": 30,
+   "unlockLevel": 34,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "tulip_pot",
+   "coins": 15,
+   "unlockLevel": 38,
+   "tags": [
+    "garden",
+    "market"
+   ]
+  },
+  {
+   "id": "sunflower_patch",
+   "coins": 25,
+   "unlockLevel": 42,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "bench",
+   "coins": 20,
+   "unlockLevel": 46,
+   "tags": [
+    "garden",
+    "market",
+    "pond"
+   ]
+  },
+  {
+   "id": "swing",
+   "coins": 40,
+   "unlockLevel": 50,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "scarecrow",
+   "coins": 25,
+   "unlockLevel": 54,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "birdhouse",
+   "coins": 20,
+   "unlockLevel": 58,
+   "tags": [
+    "garden",
+    "fence"
+   ]
+  },
+  {
+   "id": "wishing_well",
+   "coins": 50,
+   "unlockLevel": 62,
+   "tags": [
+    "garden"
+   ]
+  },
+  {
+   "id": "haystack_pile",
+   "coins": 15,
+   "unlockLevel": 66,
+   "tags": [
+    "garden",
+    "fence"
+   ]
+  },
+  {
+   "id": "wheelbarrow",
+   "coins": 25,
+   "unlockLevel": 70,
+   "tags": [
+    "garden",
+    "market"
+   ]
+  },
+  {
+   "id": "mailbox",
+   "coins": 20,
+   "unlockLevel": 74,
+   "tags": [
+    "fence",
+    "path"
+   ]
+  },
+  {
+   "id": "lantern_post",
+   "coins": 30,
+   "unlockLevel": 78,
+   "tags": [
+    "path",
+    "market",
+    "pond"
+   ]
+  },
+  {
+   "id": "bunny_statue",
+   "coins": 40,
+   "unlockLevel": 82,
+   "tags": [
+    "garden",
+    "pond"
+   ]
+  },
+  {
+   "id": "duck_statue",
+   "coins": 40,
+   "unlockLevel": 86,
+   "tags": [
+    "pond"
+   ]
+  },
+  {
+   "id": "lily_pad_set",
+   "coins": 30,
+   "unlockLevel": 88,
+   "tags": [
+    "pond"
+   ]
+  },
+  {
+   "id": "stepping_stones",
+   "coins": 35,
+   "unlockLevel": 92,
+   "tags": [
+    "pond",
+    "path"
+   ]
+  },
+  {
+   "id": "little_bridge",
+   "coins": 60,
+   "unlockLevel": 95,
+   "tags": [
+    "pond"
+   ]
+  },
+  {
+   "id": "golden_tractor",
+   "coins": 0,
+   "unlockLevel": 100,
+   "tags": [
+    "garden",
+    "market"
+   ]
+  }
+ ],
+ "slots": [
+  {
+   "id": "garden_1",
+   "tag": "garden",
+   "x": 1180,
+   "y": 520
+  },
+  {
+   "id": "garden_2",
+   "tag": "garden",
+   "x": 1700,
+   "y": 520
+  },
+  {
+   "id": "garden_3",
+   "tag": "garden",
+   "x": 560,
+   "y": 960
+  },
+  {
+   "id": "garden_4",
+   "tag": "garden",
+   "x": 860,
+   "y": 480
+  },
+  {
+   "id": "garden_5",
+   "tag": "garden",
+   "x": 1250,
+   "y": 960
+  },
+  {
+   "id": "garden_6",
+   "tag": "garden",
+   "x": 2150,
+   "y": 540
+  },
+  {
+   "id": "garden_7",
+   "tag": "garden",
+   "x": 330,
+   "y": 560
+  },
+  {
+   "id": "garden_8",
+   "tag": "garden",
+   "x": 1880,
+   "y": 960
+  },
+  {
+   "id": "fence_1",
+   "tag": "fence",
+   "x": 120,
+   "y": 1080
+  },
+  {
+   "id": "fence_2",
+   "tag": "fence",
+   "x": 640,
+   "y": 1080
+  },
+  {
+   "id": "fence_3",
+   "tag": "fence",
+   "x": 1160,
+   "y": 1080
+  },
+  {
+   "id": "fence_4",
+   "tag": "fence",
+   "x": 1680,
+   "y": 1080
+  },
+  {
+   "id": "fence_5",
+   "tag": "fence",
+   "x": 2200,
+   "y": 1080
+  },
+  {
+   "id": "fence_6",
+   "tag": "fence",
+   "x": 2720,
+   "y": 1080
+  },
+  {
+   "id": "path_1",
+   "tag": "path",
+   "x": 600,
+   "y": 660
+  },
+  {
+   "id": "path_2",
+   "tag": "path",
+   "x": 1200,
+   "y": 660
+  },
+  {
+   "id": "path_3",
+   "tag": "path",
+   "x": 1800,
+   "y": 670
+  },
+  {
+   "id": "path_4",
+   "tag": "path",
+   "x": 2300,
+   "y": 660
+  },
+  {
+   "id": "pond_1",
+   "tag": "pond",
+   "x": 2420,
+   "y": 470
+  },
+  {
+   "id": "pond_2",
+   "tag": "pond",
+   "x": 2700,
+   "y": 450
+  },
+  {
+   "id": "pond_3",
+   "tag": "pond",
+   "x": 2560,
+   "y": 520
+  },
+  {
+   "id": "market_1",
+   "tag": "market",
+   "x": 2260,
+   "y": 880
+  },
+  {
+   "id": "market_2",
+   "tag": "market",
+   "x": 2580,
+   "y": 880
+  },
+  {
+   "id": "market_3",
+   "tag": "market",
+   "x": 2420,
+   "y": 960
+  }
+ ]
+}

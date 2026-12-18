@@ -1,0 +1,62 @@
+{
+ "customers": [
+  {
+   "id": "little_panda",
+   "name": "Little Panda",
+   "favourites": [
+    "carrot",
+    "apple",
+    "milk_bottle",
+    "strawberry"
+   ]
+  },
+  {
+   "id": "bunny_bea",
+   "name": "Bunny Bea",
+   "favourites": [
+    "carrot",
+    "cabbage",
+    "radish",
+    "spinach"
+   ]
+  },
+  {
+   "id": "granny_goose",
+   "name": "Granny Goose",
+   "favourites": [
+    "bread",
+    "butter",
+    "egg",
+    "strawberry_jam"
+   ]
+  },
+  {
+   "id": "tiny_turtle",
+   "name": "Tiny Turtle",
+   "favourites": [
+    "cucumber",
+    "watermelon",
+    "grapes",
+    "lemon"
+   ]
+  },
+  {
+   "id": "mr_fox",
+   "name": "Mr. Fox",
+   "favourites": [
+    "potato",
+    "corn",
+    "cheese",
+    "honey_jar"
+   ]
+  },
+  {
+   "id": "grandpa",
+   "name": "Farmer Grandpa",
+   "favourites": [
+    "pumpkin",
+    "bouquet"
+   ]
+  }
+ ]
+}
